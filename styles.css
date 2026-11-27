@@ -77,17 +77,19 @@ img {
 .wordmark {
   display: inline-flex;
   align-items: center;
-  width: 54px;
-  height: 54px;
-  flex: 0 0 54px;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
   border-radius: 50%;
   overflow: hidden;
   background: var(--paper);
 }
 
 .wordmark img {
-  width: 100%;
-  height: 100%;
+  display: block;
+  width: 42px;
+  height: 42px;
+  max-width: 42px;
   object-fit: cover;
 }
 
@@ -475,6 +477,15 @@ h2 em {
   margin-top: 62px;
 }
 
+.gallery-item-sixth {
+  grid-column: 2;
+  margin-top: 14px;
+}
+
+.gallery-item-sixth img {
+  object-position: center;
+}
+
 .collection-footnote {
   display: flex;
   align-items: baseline;
@@ -776,6 +787,11 @@ h2 em {
     margin-top: -26px;
   }
 
+  .gallery-item-sixth {
+    grid-column: 2;
+    margin-top: 36px;
+  }
+
   .contact-aside {
     flex-basis: 185px;
     width: 185px;
@@ -799,9 +815,15 @@ h2 em {
   }
 
   .wordmark {
-    width: 46px;
-    height: 46px;
-    flex-basis: 46px;
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+  }
+
+  .wordmark img {
+    width: 36px;
+    height: 36px;
+    max-width: 36px;
   }
 
   .main-nav {
@@ -926,6 +948,10 @@ h2 em {
 
   .gallery-item-last {
     margin-top: -12px;
+  }
+
+  .gallery-item-sixth {
+    margin-top: 18px;
   }
 
   .gallery-item figcaption {
